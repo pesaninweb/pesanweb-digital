@@ -4,89 +4,57 @@
  */
 import { html, css } from '@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js';
 import { DDD } from '@haxtheweb/d-d-d/d-d-d.js';
-
-/**
- * `kang-steps-cta`
- * Langkah bernomor besar + CTA amber (spesifikasi MotionSites via KiloCode).
- * Properti steps: "Judul:deskripsi|Judul:deskripsi|..." (atribut HTML).
- * Warna dipetakan ke token DDD: #F59E0B -> keystoneYellow, #111827 -> coalyGray.
- * @demo index.html
- * @element kang-steps-cta
- */
+/** `kang-steps-cta` — bar hitam + manifesto kata terisi saat scroll (signature Orvante Agency) + 4 langkah. @element kang-steps-cta */
 export class KangStepsCta extends DDD {
-  static get tag() { return "kang-steps-cta"; }
-  constructor() {
-    super();
-    this.steps = ""; this.ctaLabel = ""; this.ctaHref = "";
-    this.t = this.t || {};
-    this.t = { ...this.t, ctaLabel: "Mulai Konsultasi Gratis" };
+  static get tag(){return "kang-steps-cta";}
+  constructor(){super();this.manifesto="Usaha yang kuat dibangun dengan strategi dan praktik, bukan sekadar tampilan. Setiap langkah dirancang untuk menarik perhatian, menggerakkan tindakan, dan menumbuhkan usaha Anda.";this.steps="";this.ctaLabel="Konsultasi Gratis";this.ctaHref="hubungi";this._fill=0;}
+  static get properties(){return{...super.properties,manifesto:{type:String},steps:{type:String},ctaLabel:{type:String,attribute:"cta-label"},ctaHref:{type:String,attribute:"cta-href"},_fill:{type:Number,state:true}};}
+  connectedCallback(){super.connectedCallback();
+    this._onScroll=()=>{if(this._raf)return;this._raf=requestAnimationFrame(()=>{this._raf=null;
+      const r=this.getBoundingClientRect(),vh=innerHeight;
+      this._fill=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height*.6)));});};
+    addEventListener("scroll",this._onScroll,{passive:true});this._onScroll();}
+  disconnectedCallback(){removeEventListener("scroll",this._onScroll);super.disconnectedCallback();}
+  static get styles(){return[super.styles,css`
+    @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Archivo:wdth,wght@62..125,400..800&display=swap');
+    :host{display:block;background:#0d0c0a;color:#f6f1e7;border-radius:20px;overflow:hidden;font-family:"Inter Tight",system-ui,sans-serif}
+    .bar{display:flex;justify-content:space-between;gap:16px;padding:22px clamp(20px,5vw,56px);border-bottom:1px solid rgba(246,241,231,.16);font-family:Archivo,system-ui,sans-serif;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+    .bar .muted{color:#8a8478}
+    .body{padding:clamp(36px,7vw,84px) clamp(20px,5vw,56px)}
+    .manifesto{font-size:clamp(27px,4.2vw,52px);line-height:1.33;letter-spacing:-.028em;font-weight:500;max-width:830px;margin:0 auto;text-align:center}
+    .manifesto .w{color:#5c574e;transition:color .3s}
+    .manifesto .w.on{color:#f6f1e7}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:56px 0 40px}
+    .num{font-family:Archivo,system-ui,sans-serif;font-weight:640;font-size:44px;color:#d97706;line-height:1;transition:transform .25s}
+    .step:hover .num{transform:rotate(6deg)}
+    .step h3{font-size:17px;font-weight:600;margin:12px 0 6px}
+    .step p{font-size:14px;line-height:1.55;color:rgba(246,241,231,.68);margin:0}
+    .cta-wrap{text-align:center}
+    .cta{display:inline-block;background:#d97706;color:#141210;font-weight:600;font-size:16px;padding:16px 34px;border-radius:999px;text-decoration:none;transition:transform .25s}
+    .cta:hover{transform:translateY(-2px)}
+    .cta:focus-visible{outline:3px solid #f6f1e7;outline-offset:3px}
+    @media (max-width:760px){.steps{grid-template-columns:1fr 1fr}.bar .mid{display:none}.cta{display:block}}
+    @media (max-width:440px){.steps{grid-template-columns:1fr}}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}.manifesto .w{color:#f6f1e7}}
+  `];}
+  render(){
+    const words=(this.manifesto||"").split(/\s+/).filter(Boolean);
+    const lit=Math.round(this._fill*words.length);
+    const steps=(this.steps||"").split("|").filter(Boolean).map(s=>{const i=s.indexOf(":");return i<0?{t:s,d:""}:{t:s.slice(0,i),d:s.slice(i+1)};});
+    return html`<div class="bar"><span>Ngadiluwih, <span class="muted">Kediri</span></span><span class="mid muted">Scroll down ↓</span><span>Praktik <span class="muted">sampai bisa</span></span></div>
+    <div class="body">
+      <p class="manifesto">${words.map((w,i)=>html`<span class="w ${i<lit?"on":""}">${w} </span>`)}</p>
+      <div class="steps">${steps.map((s,i)=>html`<div class="step"><div class="num">${i+1}</div><h3>${s.t}</h3>${s.d?html`<p>${s.d}</p>`:html``}</div>`)}</div>
+      <div class="cta-wrap"><a class="cta" href="${this.ctaHref}">${this.ctaLabel} ↗</a></div>
+    </div>`;
   }
-  static get properties() {
-    return { ...super.properties, steps: { type: String }, ctaLabel: { type: String, attribute: "cta-label" }, ctaHref: { type: String, attribute: "cta-href" } };
-  }
-  static get styles() {
-    return [super.styles, css`
-      :host { display: block; font-family: var(--ddd-font-navigation); }
-      .bungkus {
-        box-sizing: border-box; padding: var(--ddd-spacing-10) var(--ddd-spacing-8);
-        border-radius: var(--ddd-radius-lg);
-        background-color: light-dark(var(--ddd-theme-default-limestoneLight), var(--ddd-theme-default-coalyGray));
-        color: light-dark(var(--ddd-theme-default-coalyGray), var(--ddd-theme-default-white));
-        display: flex; flex-direction: column; gap: var(--ddd-spacing-8);
-      }
-      ol { margin: var(--ddd-spacing-0); padding: var(--ddd-spacing-0); list-style: none;
-        display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--ddd-spacing-8); }
-      li { animation: geser 0.7s ease both; }
-      li:nth-child(2) { animation-delay: 0.15s; }
-      li:nth-child(3) { animation-delay: 0.3s; }
-      li:nth-child(4) { animation-delay: 0.45s; }
-      @keyframes geser { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: translateX(0); } }
-      @media (prefers-reduced-motion: reduce) { li { animation: none; } .cta { animation: none; } }
-      .nomor {
-        display: inline-block; font-size: var(--ddd-font-size-3xl); font-weight: var(--ddd-font-weight-black);
-        line-height: var(--ddd-lh-100);
-        color: light-dark(var(--ddd-theme-default-nittanyNavy), var(--ddd-theme-default-keystoneYellow));
-        transition: transform 0.25s ease;
-      }
-      li:hover .nomor { transform: rotate(6deg); }
-      h3 { margin: var(--ddd-spacing-3) var(--ddd-spacing-0) var(--ddd-spacing-2); font-size: var(--ddd-font-size-s); }
-      .desc { margin: var(--ddd-spacing-0); font-size: var(--ddd-font-size-4xs); line-height: var(--ddd-lh-150); opacity: 0.85; }
-      .cta {
-        align-self: center; padding: var(--ddd-spacing-4) var(--ddd-spacing-10);
-        border-radius: var(--ddd-radius-rounded);
-        background-color: var(--ddd-theme-default-keystoneYellow); color: var(--ddd-theme-default-coalyGray);
-        font-size: var(--ddd-font-size-s); font-weight: var(--ddd-font-weight-black);
-        text-decoration: none; animation: denyut 2.4s ease-in-out infinite;
-      }
-      @keyframes denyut { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
-      .cta:hover, .cta:focus-visible { animation: none; box-shadow: var(--ddd-boxShadow-lg); outline: var(--ddd-border-md); outline-offset: var(--ddd-spacing-1); }
-      @media (max-width: 640px) {
-        .bungkus { padding: var(--ddd-spacing-8) var(--ddd-spacing-5); }
-        ol { grid-template-columns: 1fr; gap: var(--ddd-spacing-6); }
-        .cta { align-self: stretch; text-align: center; }
-      }
-    `];
-  }
-  get daftarSteps() {
-    return (this.steps || "").split("|").map((s) => s.trim()).filter(Boolean).map((s) => {
-      const [judul, ...desc] = s.split(":");
-      return { judul: judul.trim(), desc: desc.join(":").trim() };
-    });
-  }
-  render() {
-    return html`<section class="bungkus">
-      <slot></slot>
-      ${this.daftarSteps.length ? html`<ol>${this.daftarSteps.map((s, i) => html`<li>
-        <span class="nomor" aria-hidden="true">${i + 1}</span>
-        <h3>${s.judul}</h3>
-        ${s.desc ? html`<p class="desc">${s.desc}</p>` : ""}
-      </li>`)}</ol>` : ""}
-      ${this.ctaHref ? html`<a class="cta" href=${this.ctaHref}>${this.ctaLabel || this.t.ctaLabel}</a>` : ""}
-    </section>`;
-  }
-  haxHooks() { return { gizmoRegistration: "haxgizmoRegistration" }; }
-  haxgizmoRegistration(store) {
-  }
-  static get haxProperties() { return { canScale: true, canPosition: true, gizmo: { title: "kang-steps-cta", description: "Komponen motion Kang PesanWeb", icon: "icons:view-module", color: "amber", groups: ["Content"] }, settings: { configure: [], advanced: [] } }; }
+  static get haxProperties(){return{canScale:false,canPosition:true,canEditSource:true,
+    gizmo:{title:"Kang Steps CTA",description:"Manifesto + langkah + CTA Kang PesanWeb",icon:"editor:format-list-numbered",color:"orange",tags:["Content","cta"],handles:[]},
+    settings:{configure:[
+      {property:"manifesto",title:"Manifesto",inputMethod:"textarea"},
+      {property:"steps",title:"Langkah (Judul:deskripsi|...)",inputMethod:"textarea"},
+      {property:"cta-label",title:"Label CTA",inputMethod:"textfield"},
+      {property:"cta-href",title:"Tautan CTA",inputMethod:"textfield"}],advanced:[]},
+    demoSchema:[{tag:"kang-steps-cta",properties:{steps:"Konsultasi Kebutuhan:|Tentukan Target:","cta-label":"Konsultasi Gratis","cta-href":"hubungi"},content:""}]};}
 }
-globalThis.customElements.define(KangStepsCta.tag, KangStepsCta);
+globalThis.customElements.define(KangStepsCta.tag,KangStepsCta);
