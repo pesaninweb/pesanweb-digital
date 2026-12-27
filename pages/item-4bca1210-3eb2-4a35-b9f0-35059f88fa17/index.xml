@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>item-4bca1210-3eb2-4a35-b9f0-35059f88fa17</id>
+<indent>0</indent>
+<location>pages/item-4bca1210-3eb2-4a35-b9f0-35059f88fa17/index.xml</location>
+<slug>tentang</slug>
+<order>4</order>
+<parent></parent>
+<title>Tentang</title>
+<description>Tentang Andy, Kang PesanWeb, pengajar informatika.</description>
+<metadata>
+<published>true</published>
+<locked>false</locked>
+<hideInMenu>false</hideInMenu>
+<created>1798328744</created>
+<updated>1798328744</updated>
+<images>
+</images>
+<videos>
+</videos>
+</metadata>
+<content><![CDATA[<h2>Tentang Andy — Kang PesanWeb</h2><p>Pengajar informatika dari Ngadiluwih, Kabupaten Kediri, Jawa Timur. Mengelola Instagram @soalcarabisa untuk tutorial teknologi &amp; AI praktis dan @sayurhijau19 untuk hidup sehat dengan sayur hijau.</p><p>Fokus saya: membuat teknologi mudah dipraktikkan pemula, dari website, aplikasi, AI lokal, sampai digital marketing.</p>]]></content>
+</item>

@@ -1,0 +1,23 @@
+{
+    "id": "item-2e2e53ce-050c-47cf-8ec1-ca427fa47dae",
+    "indent": 0,
+    "location": "pages/item-2e2e53ce-050c-47cf-8ec1-ca427fa47dae/index.json",
+    "slug": "layanan",
+    "order": 1,
+    "parent": null,
+    "title": "Layanan",
+    "description": "Layanan Apapun tujuan Anda dalam digital marketing dan optimasi usaha, kami siap bantu. 🌐 Jasa Website Company profile, landing page, dan website pembelajaran. Ada tutorial pengelolaannya. 🤖 Privat Di",
+    "metadata": {
+        "published": true,
+        "locked": false,
+        "hideInMenu": false,
+        "created": 1798328737,
+        "updated": 1798329003,
+        "images": [],
+        "videos": [],
+        "overridePathauto": false,
+        "readtime": 1,
+        "files": []
+    },
+    "content": "<h2>Layanan</h2><p>Apapun tujuan Anda dalam digital marketing dan optimasi usaha, kami siap bantu.</p><grid-plate layout=\"1-1\"><div slot=\"col-1\"><h3>🌐 Jasa Website</h3><p>Company profile, landing page, dan website pembelajaran. Ada tutorial pengelolaannya.</p></div><div slot=\"col-2\"><h3>🤖 Privat Digital &amp; AI</h3><p>Belajar 1-on-1 full praktik: digital marketing, website, dan tools AI.</p></div></grid-plate><grid-plate layout=\"1-1\"><div slot=\"col-1\"><h3>📣 Pendampingan FB/IG Ads</h3><p>Menyiapkan akun dan materi iklan, menjalankan kampanye, membaca hasilnya.</p></div><div slot=\"col-2\"><h3>📚 Buku &amp; Produk Digital</h3><p>Buku pemrograman dan menu diet karbo, versi gratis 12 halaman tersedia.</p></div></grid-plate><p><a href=\"paket-harga\"><strong>Lihat Paket &amp; Harga</strong></a> &nbsp; <a href=\"hubungi\">Konsultasi Gratis</a></p>"
+}
