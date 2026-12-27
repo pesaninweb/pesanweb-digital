@@ -1,0 +1,17 @@
+id: item-4bca1210-3eb2-4a35-b9f0-35059f88fa17
+indent: 0
+location: pages/item-4bca1210-3eb2-4a35-b9f0-35059f88fa17/index.yaml
+slug: tentang
+order: 4
+parent: null
+title: Tentang
+description: "Tentang Andy, Kang PesanWeb, pengajar informatika."
+metadata:
+  published: true
+  locked: false
+  hideInMenu: false
+  created: 1798328744
+  updated: 1798328744
+  images: []
+  videos: []
+content: "<h2>Tentang Andy — Kang PesanWeb</h2><p>Pengajar informatika dari Ngadiluwih, Kabupaten Kediri, Jawa Timur. Mengelola Instagram @soalcarabisa untuk tutorial teknologi &amp; AI praktis dan @sayurhijau19 untuk hidup sehat dengan sayur hijau.</p><p>Fokus saya: membuat teknologi mudah dipraktikkan pemula, dari website, aplikasi, AI lokal, sampai digital marketing.</p>"
