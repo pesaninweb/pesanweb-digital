@@ -1,8 +1,6 @@
-[Lihat Paket](paket-harga)
-
 ### Apa Tujuan & Harapan Anda?
 
-### Dapatkan Tujuan Anda dalam 4 Langkah
+### Paket & Harga
 
 ### Buku & Produk Digital
 
