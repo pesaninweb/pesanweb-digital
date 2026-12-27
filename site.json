@@ -1,1 +1,185 @@
-{}
+{
+    "id": "476a80ae-da90-47d0-bf2c-890150c36747",
+    "title": "Kang PesanWeb — Go Digital, Go Online",
+    "author": "",
+    "description": "",
+    "license": "by-sa",
+    "metadata": {
+        "author": {},
+        "site": {
+            "name": "pesanweb-digital",
+            "logo": "assets/future-traveler.png",
+            "settings": {
+                "lang": "id",
+                "publishPagesOn": true,
+                "canonical": true,
+                "pathauto": true
+            },
+            "created": 1798328719,
+            "updated": 1798329409,
+            "git": {
+                "vendor": "github",
+                "branch": "gh-pages"
+            }
+        },
+        "theme": {
+            "element": "astrowind-theme",
+            "path": "@haxtheweb/papermod-theme/lib/astrowind-theme.js",
+            "name": "AstroWind",
+            "thumbnail": "@haxtheweb/haxcms-elements/lib/theme-screenshots/theme-astrowind-theme-thumb.jpg",
+            "description": "A landing page or small organization site that leads with big headings, card grids of sections and a tinted footer.",
+            "category": [
+                "Website",
+                "Landing page",
+                "Organization"
+            ],
+            "hidden": false,
+            "priority": 0,
+            "terrible": false,
+            "supportedPalettes": null,
+            "layout": "Top nav",
+            "designSystem": "Future Traveler",
+            "inspiredBy": "Astro",
+            "inspiredByTheme": "AstroWind",
+            "acceptsDesignSystems": true,
+            "variables": {}
+        },
+        "node": {
+            "fields": {}
+        },
+        "platform": {
+            "audience": "expert",
+            "features": {},
+            "allowedBlocks": []
+        }
+    },
+    "items": [
+        {
+            "id": "item-home-default-starter",
+            "indent": 0,
+            "location": "pages/item-home-default-starter/index.html",
+            "slug": "beranda",
+            "order": 0,
+            "parent": null,
+            "title": "Beranda",
+            "description": "Mentor Bisnis Online & Pengajar Informatika Siap Bantu Anda Go Digital, Go Online! Jangan biarkan impian Anda terbang menghilang. Saya Andy, Kang PesanWeb dari Ngadiluwih, Kediri — membantu belajar di",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "locked": false,
+                "created": 1798328716,
+                "updated": 1798329001,
+                "overridePathauto": false,
+                "readtime": 1,
+                "videos": [],
+                "images": [],
+                "files": []
+            }
+        },
+        {
+            "id": "item-2e2e53ce-050c-47cf-8ec1-ca427fa47dae",
+            "indent": 0,
+            "location": "pages/item-2e2e53ce-050c-47cf-8ec1-ca427fa47dae/index.html",
+            "slug": "layanan",
+            "order": 1,
+            "parent": null,
+            "title": "Layanan",
+            "description": "Layanan Apapun tujuan Anda dalam digital marketing dan optimasi usaha, kami siap bantu. 🌐 Jasa Website Company profile, landing page, dan website pembelajaran. Ada tutorial pengelolaannya. 🤖 Privat Di",
+            "metadata": {
+                "published": true,
+                "locked": false,
+                "hideInMenu": false,
+                "created": 1798328737,
+                "updated": 1798329003,
+                "images": [],
+                "videos": [],
+                "overridePathauto": false,
+                "readtime": 1,
+                "files": []
+            }
+        },
+        {
+            "id": "item-236f9823-b1ea-48d4-a17c-8bbd9cdaf23b",
+            "indent": 0,
+            "location": "pages/item-236f9823-b1ea-48d4-a17c-8bbd9cdaf23b/index.html",
+            "slug": "paket-harga",
+            "order": 2,
+            "parent": null,
+            "title": "Paket & Harga",
+            "description": "Paket Harga Privat Digital & Layanan Silakan pilih sesuai kebutuhan Anda. 🤖 Privat Digital & AI Rp499.000 / 1 hari online 1-on-1, full praktik Praktik tools AI Mentoring chat 1 bulan Pilih Paket Ini 🎓",
+            "metadata": {
+                "published": true,
+                "locked": false,
+                "hideInMenu": false,
+                "created": 1798328739,
+                "updated": 1798329409,
+                "images": [],
+                "videos": [],
+                "overridePathauto": false,
+                "readtime": 1,
+                "files": []
+            }
+        },
+        {
+            "id": "item-ee606e52-1483-4510-8d22-cfda45201206",
+            "indent": 0,
+            "location": "pages/item-ee606e52-1483-4510-8d22-cfda45201206/index.html",
+            "slug": "buku",
+            "order": 3,
+            "parent": null,
+            "title": "Buku",
+            "description": "Buku & Produk Digital Belajar bertahap, praktik di tiap bab, versi gratis 12 halaman untuk mulai. 🌐 Belajar Membuat Website HTML & JavaScript untuk pemula, sampai menerbitkan website sendiri. 🗄️ Aplik",
+            "metadata": {
+                "published": true,
+                "locked": false,
+                "hideInMenu": false,
+                "created": 1798328741,
+                "updated": 1798329008,
+                "images": [],
+                "videos": [],
+                "overridePathauto": false,
+                "readtime": 1,
+                "files": []
+            }
+        },
+        {
+            "id": "item-4bca1210-3eb2-4a35-b9f0-35059f88fa17",
+            "indent": 0,
+            "location": "pages/item-4bca1210-3eb2-4a35-b9f0-35059f88fa17/index.html",
+            "slug": "tentang",
+            "order": 4,
+            "parent": null,
+            "title": "Tentang",
+            "description": "Tentang Andy, Kang PesanWeb, pengajar informatika.",
+            "metadata": {
+                "published": true,
+                "locked": false,
+                "hideInMenu": false,
+                "created": 1798328744,
+                "updated": 1798328744,
+                "images": [],
+                "videos": []
+            }
+        },
+        {
+            "id": "item-053c4937-9ee8-409c-a0a3-76d70d631b3f",
+            "indent": 0,
+            "location": "pages/item-053c4937-9ee8-409c-a0a3-76d70d631b3f/index.html",
+            "slug": "hubungi",
+            "order": 5,
+            "parent": null,
+            "title": "Hubungi",
+            "description": "Hubungi Kang PesanWeb untuk konsultasi gratis.",
+            "metadata": {
+                "published": true,
+                "locked": false,
+                "hideInMenu": false,
+                "created": 1798328746,
+                "updated": 1798328746,
+                "images": [],
+                "videos": []
+            }
+        }
+    ],
+    "location": "/_sites/pesanweb-digital/index.html"
+}
