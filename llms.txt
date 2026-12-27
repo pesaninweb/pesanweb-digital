@@ -1,0 +1,29 @@
+# Kang PesanWeb — Go Digital, Go Online
+
+HAXcms is a file-based CMS: authored pages and metadata are stored as portable files, not locked into a database-only workflow.
+The canonical site structure is `site.json`, represented in JSON Outline Schema (`id`, `parent`, `order`, `slug`, `location`, and `metadata`).
+Use HAX CLI and ecosystem tooling to maintain human-authored content while keeping machine-readable outputs synchronized.
+Managed files (feeds, search indexes, manifests, and this `llms.txt`) are generated artifacts and should be rebuilt by tooling.
+
+## Core resources
+- [site.json](/pesanweb-digital/site.json): Canonical site manifest and navigation tree in JSON Outline Schema format.
+- [llms.txt](/pesanweb-digital/llms.txt): LLM-oriented guide to this site and its machine-readable resources.
+- [llms-full.txt](/pesanweb-digital/llms-full.txt): The whole site as one markdown document, in outline order.
+- [Whole site as HTML](/pesanweb-digital/x/api/v1/site/export/html): Every page in one HTML document.
+- [AGENTS.md](/pesanweb-digital/AGENTS.md): Instructions for AI agents working on this site's files.
+
+## Pages
+- [Beranda](/pesanweb-digital/pages/item-home-default-starter/index.md): Mentor Bisnis Online & Pengajar Informatika Siap Bantu Anda Go Digital, Go Online! -------------------------------------- Jangan biarkan impian Anda terbang menghilang.
+- [Layanan](/pesanweb-digital/pages/item-2e2e53ce-050c-47cf-8ec1-ca427fa47dae/index.md): Layanan ------- Apapun tujuan Anda dalam digital marketing dan optimasi usaha, kami siap bantu. 🌐 Jasa Website Company profile, landing page, dan website pembelajaran.
+- [Paket & Harga](/pesanweb-digital/pages/item-236f9823-b1ea-48d4-a17c-8bbd9cdaf23b/index.md): Paket Harga Privat Digital & Layanan ------------------------------------ Silakan pilih sesuai kebutuhan Anda. 🤖 Privat Digital & AI Rp499.000 / 1 hari online 1-on-1, full praktik Praktik tools AI Mentoring chat 1 bulan Pilih Paket Ini 🎓…
+- [Buku](/pesanweb-digital/pages/item-ee606e52-1483-4510-8d22-cfda45201206/index.md): Buku & Produk Digital --------------------- Belajar bertahap, praktik di tiap bab, versi gratis 12 halaman untuk mulai. 🌐 Belajar Membuat Website HTML & JavaScript untuk pemula, sampai menerbitkan website sendiri. 🗄️ Aplikasi Database PHP…
+- [Tentang](/pesanweb-digital/pages/item-4bca1210-3eb2-4a35-b9f0-35059f88fa17/index.md): Tentang Andy, Kang PesanWeb, pengajar informatika.
+- [Hubungi](/pesanweb-digital/pages/item-053c4937-9ee8-409c-a0a3-76d70d631b3f/index.md): Hubungi Kang PesanWeb untuk konsultasi gratis.
+
+## Optional
+- [Search index](/pesanweb-digital/lunrSearchIndex.json): Lunr corpus for quick full-text retrieval.
+- [RSS feed](/pesanweb-digital/rss.xml): Site updates in RSS format.
+- [Atom feed](/pesanweb-digital/atom.xml): Site updates in Atom format.
+- [Sitemap](/pesanweb-digital/sitemap.xml): URL-level discovery map for the published site.
+- [Agent skills](/pesanweb-digital/.well-known/agent-skills/index.json): Agent Skills discovery index (agentskills.io v0.2.0) listing skills that teach an agent how to read, author, audit, and remix this site.
+- [HAX skill catalog](https://raw.githubusercontent.com/haxtheweb/praw/stable/skills/index.json): Every HAX agent skill, maintained in PRAW; fetch skills this site does not ship from here.
